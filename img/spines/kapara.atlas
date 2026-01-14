@@ -1,0 +1,265 @@
+
+kapara.png
+size: 2048, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+あご影
+  rotate: true
+  xy: 975, 123
+  size: 165, 139
+  orig: 165, 139
+  offset: 0, 0
+  index: -1
+ゲーム盤
+  rotate: false
+  xy: 821, 801
+  size: 167, 221
+  orig: 167, 221
+  offset: 0, 0
+  index: -1
+上まぶた
+  rotate: false
+  xy: 803, 14
+  size: 117, 90
+  orig: 117, 90
+  offset: 0, 0
+  index: -1
+下まぶた
+  rotate: false
+  xy: 655, 287
+  size: 105, 65
+  orig: 105, 65
+  offset: 0, 0
+  index: -1
+前髪影
+  rotate: false
+  xy: 252, 154
+  size: 170, 131
+  orig: 170, 131
+  offset: 0, 0
+  index: -1
+包帯
+  rotate: false
+  xy: 567, 587
+  size: 207, 182
+  orig: 207, 182
+  offset: 0, 0
+  index: -1
+口_まる呼吸
+  rotate: true
+  xy: 922, 2
+  size: 25, 22
+  orig: 25, 22
+  offset: 0, 0
+  index: -1
+口_ラフ開き
+  rotate: true
+  xy: 997, 3
+  size: 44, 26
+  orig: 44, 26
+  offset: 0, 0
+  index: -1
+口_笑顔
+  rotate: false
+  xy: 247, 582
+  size: 44, 20
+  orig: 44, 20
+  offset: 0, 0
+  index: -1
+口_閉じム
+  rotate: false
+  xy: 499, 587
+  size: 29, 15
+  orig: 29, 15
+  offset: 0, 0
+  index: -1
+口_閉じ横
+  rotate: false
+  xy: 530, 588
+  size: 35, 14
+  orig: 35, 14
+  offset: 0, 0
+  index: -1
+奥て
+  rotate: true
+  xy: 762, 289
+  size: 63, 124
+  orig: 63, 124
+  offset: 0, 0
+  index: -1
+奥二の腕
+  rotate: false
+  xy: 562, 771
+  size: 89, 251
+  orig: 89, 251
+  offset: 0, 0
+  index: -1
+奥腕
+  rotate: true
+  xy: 867, 424
+  size: 166, 77
+  orig: 166, 77
+  offset: 0, 0
+  index: -1
+奥足
+  rotate: false
+  xy: 2, 141
+  size: 248, 439
+  orig: 248, 439
+  offset: 0, 0
+  index: -1
+後ろ髪もみ
+  rotate: false
+  xy: 719, 65
+  size: 76, 220
+  orig: 76, 220
+  offset: 0, 0
+  index: -1
+後頭部か見
+  rotate: false
+  xy: 252, 287
+  size: 249, 293
+  orig: 249, 293
+  offset: 0, 0
+  index: -1
+手前二の腕
+  rotate: false
+  xy: 503, 306
+  size: 150, 279
+  orig: 150, 279
+  offset: 0, 0
+  index: -1
+手前手
+  rotate: true
+  xy: 719, 16
+  size: 47, 82
+  orig: 47, 82
+  offset: 0, 0
+  index: -1
+手前腕
+  rotate: true
+  xy: 776, 592
+  size: 187, 159
+  orig: 187, 159
+  offset: 0, 0
+  index: -1
+手前足
+  rotate: false
+  xy: 2, 582
+  size: 243, 440
+  orig: 243, 440
+  offset: 0, 0
+  index: -1
+白目
+  rotate: true
+  xy: 922, 29
+  size: 80, 73
+  orig: 80, 73
+  offset: 0, 0
+  index: -1
+目ハイライト
+  rotate: false
+  xy: 252, 144
+  size: 22, 8
+  orig: 22, 8
+  offset: 0, 0
+  index: -1
+眉
+  rotate: false
+  xy: 324, 584
+  size: 173, 18
+  orig: 173, 18
+  offset: 0, 0
+  index: -1
+瞳_平常
+  rotate: false
+  xy: 1043, 79
+  size: 41, 42
+  orig: 41, 42
+  offset: 0, 0
+  index: -1
+瞳_紫
+  rotate: true
+  xy: 1025, 4
+  size: 43, 46
+  orig: 43, 46
+  offset: 0, 0
+  index: -1
+耳
+  rotate: false
+  xy: 997, 49
+  size: 44, 72
+  orig: 44, 72
+  offset: 0, 0
+  index: -1
+胴体
+  rotate: false
+  xy: 247, 604
+  size: 313, 418
+  orig: 313, 418
+  offset: 0, 0
+  index: -1
+腰
+  rotate: true
+  xy: 426, 4
+  size: 281, 291
+  orig: 281, 291
+  offset: 0, 0
+  index: -1
+顔
+  rotate: false
+  xy: 655, 354
+  size: 210, 231
+  orig: 210, 231
+  offset: 0, 0
+  index: -1
+首
+  rotate: true
+  xy: 888, 290
+  size: 132, 131
+  orig: 132, 131
+  offset: 0, 0
+  index: -1
+髪前
+  rotate: false
+  xy: 797, 106
+  size: 88, 181
+  orig: 88, 181
+  offset: 0, 0
+  index: -1
+髪前奥
+  rotate: true
+  xy: 240, 4
+  size: 135, 184
+  orig: 135, 184
+  offset: 0, 0
+  index: -1
+髪手前前
+  rotate: false
+  xy: 887, 111
+  size: 86, 176
+  orig: 86, 176
+  offset: 0, 0
+  index: -1
+髪手前横
+  rotate: true
+  xy: 2, 4
+  size: 135, 236
+  orig: 135, 236
+  offset: 0, 0
+  index: -1
+髪横奥
+  rotate: false
+  xy: 653, 781
+  size: 166, 241
+  orig: 166, 241
+  offset: 0, 0
+  index: -1
+鼻
+  rotate: true
+  xy: 293, 582
+  size: 20, 29
+  orig: 20, 29
+  offset: 0, 0
+  index: -1
